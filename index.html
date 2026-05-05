@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Akshar Tech - We build modern websites that grow your business. Premium web development, UI/UX design, e-commerce, and SEO services.">
+  <title>Akshar Tech | Modern Web Development Agency</title>
+  <link rel="icon" href="source/logo.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/CurvedLoop.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="source/logo.png" alt="Akshar Tech Logo">
+        <span>Akshar<span class="logo-accent">Tech</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="contact.html" class="nav-cta">Get Started</a>
+        <div class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="blog.html">Blog</a>
+    <a href="careers.html">Careers</a>
+    <a href="contact.html">Contact</a>
+    <button class="theme-toggle" id="themeToggleMobile" aria-label="Toggle theme">🌙</button>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <canvas class="hero-particles" id="heroParticles"></canvas>
+    <div class="container">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for new projects
+        </div>
+        <h1>We Build Modern Websites That <span class="gradient-text">Grow Your Business</span></h1>
+        <p>We craft stunning, high-performance digital experiences that captivate users, drive engagement, and accelerate growth for ambitious brands.</p>
+        <div class="hero-buttons">
+          <a href="contact.html" class="btn btn-primary">Get Started →</a>
+          <a href="portfolio.html" class="btn btn-secondary">View Our Work</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3><span class="counter" data-target="150" data-suffix="+">0</span></h3>
+            <p>Projects Delivered</p>
+          </div>
+          <div class="stat-item">
+            <h3><span class="counter" data-target="50" data-suffix="+">0</span></h3>
+            <p>Happy Clients</p>
+          </div>
+          <div class="stat-item">
+            <h3><span class="counter" data-target="5" data-suffix=" Years">0</span></h3>
+            <p>Of Experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-orb"></div>
+    </div>
+  </section>
+
+  <!-- Curved Marquee Section -->
+  <section class="curved-loop-container" id="marquee-section"></section>
+
+  <!-- Services Overview -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Do</span>
+        <h2>Services That <span class="gradient-text">Drive Results</span></h2>
+        <p>We combine strategy, design, and technology to deliver digital solutions that make an impact.</p>
+      </div>
+      <div class="grid-4 reveal">
+        <div class="card service-card">
+          <div class="icon-box">💻</div>
+          <h4 class="card-title">Web Development</h4>
+          <p class="card-desc">Custom websites built with modern technologies for optimal performance and scalability.</p>
+          <a href="services.html" class="card-link">Learn More →</a>
+        </div>
+        <div class="card service-card">
+          <div class="icon-box">🎨</div>
+          <h4 class="card-title">UI/UX Design</h4>
+          <p class="card-desc">Beautiful, intuitive interfaces designed to delight users and maximize conversions.</p>
+          <a href="services.html" class="card-link">Learn More →</a>
+        </div>
+        <div class="card service-card">
+          <div class="icon-box">🛒</div>
+          <h4 class="card-title">E-commerce</h4>
+          <p class="card-desc">Powerful online stores with seamless checkout experiences that drive sales.</p>
+          <a href="services.html" class="card-link">Learn More →</a>
+        </div>
+        <div class="card service-card">
+          <div class="icon-box">📈</div>
+          <h4 class="card-title">SEO Optimization</h4>
+          <p class="card-desc">Data-driven strategies to boost your visibility and organic search rankings.</p>
+          <a href="services.html" class="card-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="section" id="about-preview" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="about-preview reveal">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=450&fit=crop" alt="Our team collaborating">
+          <div class="about-img-badge">
+            <strong>5+ Years</strong>
+            <span style="font-size:0.85rem;color:var(--text-muted);">Building Digital Products</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-label">About Us</span>
+          <h2>We're a Team of <span class="gradient-text">Digital Craftsmen</span></h2>
+          <p>At Akshar Tech, we don't just build websites — we craft digital experiences that leave lasting impressions and deliver measurable results.</p>
+          <ul class="about-features">
+            <li><span class="check">✓</span> Expert team of developers and designers</li>
+            <li><span class="check">✓</span> Agile development methodology</li>
+            <li><span class="check">✓</span> 24/7 support and maintenance</li>
+            <li><span class="check">✓</span> 100% client satisfaction guarantee</li>
+          </ul>
+          <a href="about.html" class="btn btn-primary">Learn More About Us →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Preview -->
+  <section class="section" id="portfolio-preview">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Our Work</span>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p>A selection of our recent work across industries.</p>
+      </div>
+      <div class="portfolio-grid reveal">
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=450&fit=crop" alt="E-commerce Platform">
+          <div class="portfolio-overlay">
+            <h4>ShopFlow</h4>
+            <p>E-commerce Platform</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=450&fit=crop" alt="SaaS Dashboard">
+          <div class="portfolio-overlay">
+            <h4>DataViz Pro</h4>
+            <p>Analytics Dashboard</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=600&h=450&fit=crop" alt="Finance App">
+          <div class="portfolio-overlay">
+            <h4>FinanceHub</h4>
+            <p>Financial Platform</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&h=450&fit=crop" alt="Corporate Website">
+          <div class="portfolio-overlay">
+            <h4>NexGen Corp</h4>
+            <p>Corporate Website</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=450&fit=crop" alt="Startup Landing">
+          <div class="portfolio-overlay">
+            <h4>LaunchPad</h4>
+            <p>Startup Landing Page</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=450&fit=crop" alt="Real Estate">
+          <div class="portfolio-overlay">
+            <h4>PropView</h4>
+            <p>Real Estate Portal</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;" class="reveal">
+        <a href="portfolio.html" class="btn btn-secondary">View All Projects →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">How We Work</span>
+        <h2>Our <span class="gradient-text">Process</span></h2>
+        <p>A proven methodology that delivers exceptional results, every time.</p>
+      </div>
+      <div class="process-grid reveal">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <h4>Research</h4>
+          <p>We dive deep into your business, audience, and competitors to build a solid strategy.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <h4>Design</h4>
+          <p>Our designers create stunning mockups and prototypes tailored to your brand.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <h4>Development</h4>
+          <p>Our engineers bring designs to life with clean, performant, scalable code.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <h4>Launch</h4>
+          <p>We deploy, test, and optimize to ensure a flawless launch and beyond.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Testimonials</span>
+        <h2>What Our <span class="gradient-text">Clients Say</span></h2>
+      </div>
+      <div class="testimonial-slider glass-card reveal">
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Akshar Tech transformed our online presence completely. The website they built not only looks stunning but has increased our conversions by 300%."</blockquote>
+            <div class="author">Sarah Johnson</div>
+            <div class="role">CEO, ShopFlow Inc.</div>
+          </div>
+        </div>
+        <div class="testimonial-slide" style="display:none;">
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Working with Akshar Tech was a game-changer. Their attention to detail and technical expertise is unmatched. Highly recommended!"</blockquote>
+            <div class="author">Michael Chen</div>
+            <div class="role">Founder, DataViz Pro</div>
+          </div>
+        </div>
+        <div class="testimonial-slide" style="display:none;">
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"They delivered beyond our expectations. The team is professional, responsive, and truly cares about delivering quality work."</blockquote>
+            <div class="author">Emily Rodriguez</div>
+            <div class="role">Marketing Director, NexGen</div>
+          </div>
+        </div>
+        <div class="slider-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="cta-section reveal">
+      <h2>Let's Build Something <br>Amazing Together</h2>
+      <p>Ready to transform your digital presence? Let's talk about your project.</p>
+      <a href="contact.html" class="btn btn-white">Start Your Project →</a>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <div class="container" style="text-align:center;">
+      <h3>Stay in the Loop</h3>
+      <p style="margin-bottom:0;">Get the latest insights on web development and design trends.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="source/logo.png" alt="Akshar Tech" style="height:32px;">
+            <span>Akshar<span class="logo-accent">Tech</span></span>
+          </a>
+          <p>We craft stunning digital experiences that drive growth and delight users.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="GitHub">⌥</a>
+            <a href="#" aria-label="Dribbble">◉</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="careers.html">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="blog.html">Blog</a>
+          <a href="#">Case Studies</a>
+          <a href="#">Documentation</a>
+          <a href="#">Support</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@akshartech.com">hello@akshartech.com</a>
+          <a href="tel:+15551234567">+1 (555) 123-4567</a>
+          <a href="#">123 Innovation Drive</a>
+          <a href="#">San Francisco, CA</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Akshar Tech. All rights reserved.</span>
+        <span>
+          <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Cookies</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat">💬</button>
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <h4>💬 Akshar Tech Assistant</h4>
+      <button class="chatbot-close" id="chatbotClose">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="chat-msg bot">Hi! 👋 I'm the Akshar Tech assistant. How can I help you today? Try asking about our services, pricing, or portfolio!</div>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chatInput" placeholder="Type a message...">
+      <button id="chatSend">→</button>
+    </div>
+  </div>
+
+  <script src="js/CurvedLoop.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

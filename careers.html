@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join the Akshar Tech team. Explore our open positions and career opportunities.">
+  <title>Careers | Akshar Tech</title>
+  <link rel="icon" href="source/logo.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><img src="source/logo.png" alt="Akshar Tech"><span>Akshar<span class="logo-accent">Tech</span></span></a>
+      <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="careers.html" class="active">Careers</a><a href="contact.html">Contact</a></div>
+      <div class="nav-actions"><button class="theme-toggle" id="themeToggle">🌙</button><a href="contact.html" class="nav-cta">Get Started</a><div class="hamburger" id="hamburger"><span></span><span></span><span></span></div></div>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><button class="theme-toggle" id="themeToggleMobile">🌙</button></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Join Us</span>
+      <h1>Build the Future With <span class="gradient-text">Us</span></h1>
+      <p>We're always looking for passionate people to join our growing team.</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Careers</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Open <span class="gradient-text">Positions</span></h2>
+        <p>Explore our current job openings and find your next career opportunity.</p>
+      </div>
+
+      <div class="job-list reveal">
+        <!-- Job 1 -->
+        <div class="job-card">
+          <div>
+            <h4>Senior Frontend Developer</h4>
+            <p style="font-size:0.9rem; margin-bottom:12px;">React, Next.js, Tailwind CSS</p>
+            <div class="job-tags">
+              <span class="job-tag">Full-Time</span>
+              <span class="job-tag">Remote</span>
+              <span class="job-tag">Engineering</span>
+            </div>
+          </div>
+          <button class="btn btn-secondary js-apply-btn" data-job="Senior Frontend Developer">Apply Now</button>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="job-card">
+          <div>
+            <h4>UI/UX Designer</h4>
+            <p style="font-size:0.9rem; margin-bottom:12px;">Figma, Prototyping, User Research</p>
+            <div class="job-tags">
+              <span class="job-tag">Full-Time</span>
+              <span class="job-tag">Hybrid (San Francisco)</span>
+              <span class="job-tag">Design</span>
+            </div>
+          </div>
+          <button class="btn btn-secondary js-apply-btn" data-job="UI/UX Designer">Apply Now</button>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="job-card">
+          <div>
+            <h4>Backend Engineer</h4>
+            <p style="font-size:0.9rem; margin-bottom:12px;">Node.js, PostgreSQL, AWS</p>
+            <div class="job-tags">
+              <span class="job-tag">Full-Time</span>
+              <span class="job-tag">Remote</span>
+              <span class="job-tag">Engineering</span>
+            </div>
+          </div>
+          <button class="btn btn-secondary js-apply-btn" data-job="Backend Engineer">Apply Now</button>
+        </div>
+
+        <!-- Job 4 -->
+        <div class="job-card">
+          <div>
+            <h4>Digital Marketing Specialist</h4>
+            <p style="font-size:0.9rem; margin-bottom:12px;">SEO, Content Strategy, Analytics</p>
+            <div class="job-tags">
+              <span class="job-tag">Part-Time</span>
+              <span class="job-tag">Remote</span>
+              <span class="job-tag">Marketing</span>
+            </div>
+          </div>
+          <button class="btn btn-secondary js-apply-btn" data-job="Digital Marketing Specialist">Apply Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="grid-2 reveal" style="align-items:center;">
+        <div>
+          <h2>Why Work With <span class="gradient-text">Us?</span></h2>
+          <p style="margin-top:16px;">At Akshar Tech, we believe in creating an environment where our team can thrive, grow, and do their best work.</p>
+          <ul class="about-features" style="margin-top:24px;">
+            <li><span class="check">✓</span> Flexible remote work options</li>
+            <li><span class="check">✓</span> Competitive salary and equity</li>
+            <li><span class="check">✓</span> Comprehensive health coverage</li>
+            <li><span class="check">✓</span> Continuous learning and development budget</li>
+            <li><span class="check">✓</span> Collaborative and inclusive culture</li>
+          </ul>
+        </div>
+        <div class="service-visual">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=450&fit=crop" alt="Team culture">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Modal -->
+  <div class="modal-overlay" id="applyModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal">✕</button>
+      <div class="modal-header">
+        <h2>Join the <span class="gradient-text">Team</span></h2>
+        <p>Apply for <span id="jobTitleDisplay" style="color:var(--primary); font-weight:600;"></span></p>
+      </div>
+      <form class="contact-form" id="applicationForm" novalidate>
+        <input type="hidden" id="position" name="position">
+        
+        <div class="form-group aesthetic-group" data-required="true">
+          <input type="text" id="name" name="name" placeholder=" " required>
+          <label for="name">Full Name</label>
+          <div class="error-msg">Please enter your name.</div>
+        </div>
+        
+        <div class="form-group aesthetic-group" data-required="true" data-email="true">
+          <input type="email" id="email" name="email" placeholder=" " required>
+          <label for="email">Email Address</label>
+          <div class="error-msg">Please enter a valid email address.</div>
+        </div>
+
+        <div class="form-group aesthetic-group" data-required="true">
+          <input type="tel" id="phone" name="phone" placeholder=" " required>
+          <label for="phone">Phone Number</label>
+          <div class="error-msg">Please enter your phone number.</div>
+        </div>
+
+        <div class="form-group aesthetic-group file-group" data-required="true">
+          <input type="file" id="resume" name="file" accept=".pdf,.doc,.docx" required>
+          <label for="resume">Resume (PDF/DOC)</label>
+          <div class="error-msg">Please upload your resume.</div>
+        </div>
+        
+        <div class="form-group aesthetic-group">
+          <textarea id="message" name="message" placeholder=" "></textarea>
+          <label for="message">Cover Letter</label>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="margin-top:10px;">Submit Application →</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo"><img src="source/logo.png" alt="Akshar Tech" style="height:32px;"><span>Akshar<span class="logo-accent">Tech</span></span></a><p>We craft stunning digital experiences that drive growth.</p><div class="footer-social"><a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a><a href="#">◉</a></div></div>
+        <div class="footer-col"><h4>Company</h4><a href="about.html">About Us</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="careers.html">Careers</a></div>
+        <div class="footer-col"><h4>Resources</h4><a href="blog.html">Blog</a><a href="#">Case Studies</a><a href="#">Documentation</a><a href="#">Support</a></div>
+        <div class="footer-col"><h4>Contact</h4><a href="mailto:hello@akshartech.com">hello@akshartech.com</a><a href="tel:+15551234567">+1 (555) 123-4567</a><a href="#">San Francisco, CA</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Akshar Tech. All rights reserved.</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div>
+    </div>
+  </footer>
+  <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+  <div class="chatbot-window" id="chatbotWindow"><div class="chatbot-header"><h4>💬 Akshar Tech Assistant</h4><button class="chatbot-close" id="chatbotClose">✕</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">Hi! 👋 How can I help you?</div></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Type a message..."><button id="chatSend">→</button></div></div>
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

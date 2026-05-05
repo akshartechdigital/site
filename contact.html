@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Akshar Tech - Let's discuss your next digital project.">
+  <title>Contact Us | Akshar Tech</title>
+  <link rel="icon" href="source/logo.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><img src="source/logo.png" alt="Akshar Tech"><span>Akshar<span class="logo-accent">Tech</span></span></a>
+      <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="careers.html">Careers</a><a href="contact.html" class="active">Contact</a></div>
+      <div class="nav-actions"><button class="theme-toggle" id="themeToggle">🌙</button><a href="contact.html" class="nav-cta">Get Started</a><div class="hamburger" id="hamburger"><span></span><span></span><span></span></div></div>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><button class="theme-toggle" id="themeToggleMobile">🌙</button></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Get in Touch</span>
+      <h1>Let's Build Something <span class="gradient-text">Amazing</span></h1>
+      <p>Whether you have a project in mind or just want to say hi, we'd love to hear from you.</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="section-header" style="text-align:left;margin-bottom:32px;">
+              <h2>Send Us a <span class="gradient-text">Message</span></h2>
+              <p>Fill out the form below and our team will get back to you within 24 hours.</p>
+            </div>
+
+            <div class="form-group aesthetic-group" data-required="true">
+              <input type="text" id="name" name="name" placeholder=" " required>
+              <label for="name">Full Name</label>
+              <div class="error-msg">Please enter your name.</div>
+            </div>
+            
+            <div class="form-group aesthetic-group" data-required="true" data-email="true">
+              <input type="email" id="email" name="email" placeholder=" " required>
+              <label for="email">Email Address</label>
+              <div class="error-msg">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-group aesthetic-group">
+              <select id="service" name="service" required>
+                <option value="" disabled selected hidden></option>
+                <option value="web">Web Development</option>
+                <option value="uiux">UI/UX Design</option>
+                <option value="ecommerce">E-commerce</option>
+                <option value="seo">SEO Optimization</option>
+                <option value="other">Other</option>
+              </select>
+              <label for="service">Service Needed</label>
+            </div>
+            
+            <div class="form-group aesthetic-group" data-required="true">
+              <textarea id="message" name="message" placeholder=" " required></textarea>
+              <label for="message">Your Message</label>
+              <div class="error-msg">Please enter your message.</div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send Message →</button>
+          </form>
+        </div>
+
+        <div class="reveal">
+          <div class="contact-info-cards">
+            <div class="contact-info-card">
+              <div class="icon">📍</div>
+              <div>
+                <h4>Our Office</h4>
+                <p>123 Innovation Drive<br>San Francisco, CA 94105<br>United States</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="icon">✉️</div>
+              <div>
+                <h4>Email Us</h4>
+                <p><a href="mailto:hello@akshartech.com" style="color:var(--text-secondary);">hello@akshartech.com</a><br><a href="mailto:support@akshartech.com" style="color:var(--text-secondary);">support@akshartech.com</a></p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="icon">📞</div>
+              <div>
+                <h4>Call Us</h4>
+                <p><a href="tel:+15551234567" style="color:var(--text-secondary);">+1 (555) 123-4567</a><br>Mon-Fri, 9am - 6pm PST</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-container" id="contactMap" style="position: relative; z-index: 1;">
+            <a href="https://goo.gl/maps/5Abqq6PURA4dwcEP6?g_st=aw" target="_blank" class="map-directions-btn">
+              <span>📍 Get Directions</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo"><img src="source/logo.png" alt="Akshar Tech" style="height:32px;"><span>Akshar<span class="logo-accent">Tech</span></span></a><p>We craft stunning digital experiences that drive growth.</p><div class="footer-social"><a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a><a href="#">◉</a></div></div>
+        <div class="footer-col"><h4>Company</h4><a href="about.html">About Us</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="careers.html">Careers</a></div>
+        <div class="footer-col"><h4>Resources</h4><a href="blog.html">Blog</a><a href="#">Case Studies</a><a href="#">Documentation</a><a href="#">Support</a></div>
+        <div class="footer-col"><h4>Contact</h4><a href="mailto:hello@akshartech.com">hello@akshartech.com</a><a href="tel:+15551234567">+1 (555) 123-4567</a><a href="#">San Francisco, CA</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Akshar Tech. All rights reserved.</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div>
+    </div>
+  </footer>
+  <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+  <div class="chatbot-window" id="chatbotWindow"><div class="chatbot-header"><h4>💬 Akshar Tech Assistant</h4><button class="chatbot-close" id="chatbotClose">✕</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">Hi! 👋 How can I help you?</div></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Type a message..."><button id="chatSend">→</button></div></div>
+  
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mapContainer = document.getElementById('contactMap');
+      if (mapContainer) {
+        const lat = 23.613793;
+        const lng = 72.373604;
+        
+        const map = L.map('contactMap', {
+          zoomControl: false // Optional: hide default zoom to keep it super clean, we can re-add if needed
+        }).setView([lat, lng], 14);
+
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+            subdomains: 'abcd',
+            maxZoom: 20
+        }).addTo(map);
+
+        const customIcon = L.divIcon({
+            className: 'custom-leaflet-marker',
+            html: `
+              <div style="position: relative; display: flex; flex-direction: column; align-items: center;">
+                <img src="source/logo.png" alt="Akshar Tech Logo" style="width: 56px; height: 56px; object-fit: cover; filter: drop-shadow(0px 8px 12px rgba(0,0,0,0.3)); background: white; padding: 4px; border-radius: 50%; border: 3px solid var(--primary);">
+                <div style="width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 12px solid var(--primary); margin-top: -4px;"></div>
+              </div>
+            `,
+            iconSize: [64, 76],
+            iconAnchor: [32, 76]
+        });
+
+        L.marker([lat, lng], {icon: customIcon}).addTo(map);
+      }
+    });
+  </script>
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

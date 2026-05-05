@@ -1,0 +1,44 @@
+/* CurvedLoop.css */
+.curved-loop-container {
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+  padding: 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.curved-loop-svg {
+  user-select: none;
+  width: 100%;
+  aspect-ratio: 1440 / 300;
+  overflow: visible;
+  display: block;
+  font-size: 5rem;
+  fill: var(--text);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.curved-loop-jacket {
+  width: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.curved-loop-jacket:active {
+  cursor: grabbing;
+}
+
+[data-theme="dark"] .curved-loop-svg {
+  fill: #ffffff;
+}
+
+.curved-loop-text {
+  fill: var(--primary);
+  font-family: inherit;
+}
